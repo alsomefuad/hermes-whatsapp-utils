@@ -1,0 +1,35 @@
+{
+  "users": {
+    "6285773106522": {
+      "name": "Petani Kopi",
+      "first_seen": "2025-08-15",
+      "last_active": "2025-08-15",
+      "preferred_topics": ["kopi-arabika", "budidaya-kopi", "pasaran-kopi"],
+      "research_count": 0,
+      "analysis_count": 0,
+      "language": "id",
+      "timezone": "Asia/Jakarta"
+    },
+    "6289658563102": {
+      "name": "User Kedua",
+      "first_seen": "2025-08-15",
+      "last_active": "2025-08-15",
+      "preferred_topics": [],
+      "research_count": 0,
+      "analysis_count": 0,
+      "language": "id",
+      "timezone": "Asia/Jakarta"
+    }
+  },
+  "topic_keywords": {
+    "kopi-arabika": ["arabika", "arabica", "kopi arabika"],
+    "kopi-robusta": ["robusta", "kopi robusta"],
+    "budidaya-kopi": ["budidaya", "tanam", "menanam", "pemupukan", "pupuk", "irigasi", "pemotongan", "pruning"],
+    "pasca-panen": ["pasca panen", "proses", "fermentasi", "pengeringan", "hulling", "wet hulling", "dry hulling"],
+    "pasaran-kopi": ["harga", "pasar", "pasaran", "ekspor", "impor", "tren harga"],
+    "umkm-kopi": ["umkm", "usaha", "brand", "branding", "kemasan", "packaging", "pemasaran", "marketing"],
+    "sertifikasi": ["sertifikasi", "organic", "organik", "fair trade", "indikasi geografis", "IG"],
+    "teknologi-pertanian": ["iot", "sensor", "drone", "aplikasi", "blockchain", "traceability", "digital farming"]
+  },
+  "similarity_threshold": 0.6
+}
